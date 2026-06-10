@@ -1,0 +1,12 @@
+{
+  "name": "3d-model-viewer",
+  "version": "1.0.0",
+  "description": "A lightweight 3D model viewer web app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
